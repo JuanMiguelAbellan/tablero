@@ -5,7 +5,7 @@ drag cards with the mouse **or the keyboard**, and keep working when the connect
 
 ![Board](docs/board.webp)
 
-**Live demo:** https://web-production-1e9f.up.railway.app — log in as `demo@demo.dev` in one window and `demo2@demo.dev` in a private/incognito window (both with password `demo-password`); both are members of the same board, so you can watch changes travel between them. Hosted on Railway with its own PostgreSQL. It is a shared demo, anyone can edit it.
+**Live demo:** paused on Railway to control hosting cost. Run it locally instead (see below); the seeded demo accounts are `demo@demo.dev` and `demo2@demo.dev`, password `demo-password` — log in as each in a separate window to watch changes travel between them.
 
 Stack: Node + Fastify, PostgreSQL 17 (hand-written SQL migrations, `pg`), React 19 + Vite, `@dnd-kit`, Server-Sent Events, `zod`.
 UI in Spanish.
